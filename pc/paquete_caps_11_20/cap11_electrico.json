@@ -1,0 +1,449 @@
+{
+ "nombre": "cap11_electrico",
+ "salida": "cap11_electrico.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 11",
+  "titulo": "EL SISTEMA|ELÉCTRICO",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "Si apagas el master, el motor sigue en marcha.",
+   "claves": [
+    "master,",
+    "sigue en marcha."
+   ],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.15
+   },
+   "actores": [
+    {
+     "id": "tag",
+     "tipo": "etiqueta",
+     "texto": "¿CÓMO FUNCIONA? · CAP. 11",
+     "tam_letra": 50,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 250,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "sonido": "no"
+      },
+      {
+       "tipo": "salir",
+       "t": "@master,",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "tit",
+     "tipo": "texto",
+     "texto": "EL ELÉCTRICO",
+     "tam_letra": 110,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.12,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1100,
+     "tam": 3.0,
+     "giro_vel": 40,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "panel_master",
+     "tipo": "recuadro",
+     "modelo": "master",
+     "tam_modelo": 1.0,
+     "centro": [
+      0.5,
+      0.5
+     ],
+     "giro_vel": -180,
+     "ancho": 640,
+     "alto": 300,
+     "x": 540,
+     "y": 255,
+     "titulo": "EN CABINA · CESSNA 172",
+     "titulo_tam": 34,
+     "z": 120,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@master,",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "sm",
+     "tipo": "etiqueta",
+     "texto": "¡SIGUE EN MARCHA!",
+     "tam_letra": 60,
+     "color": "#7CFC9A",
+     "x": 540,
+     "y": 1480,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@sigue",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "paralaje": 0.8
+   }
+  },
+  {
+   "id": "alt",
+   "texto": "La carga un alternador de sesenta amperios, movido por una correa: el sistema es de veintiocho voltios.",
+   "claves": [
+    "alternador",
+    "veintiocho voltios."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "al",
+     "tipo": "obj3d",
+     "modelo": "alternador",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.2,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "la",
+     "tipo": "etiqueta",
+     "texto": "ALTERNADOR 60 A",
+     "tam_letra": 60,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 800,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@alternador",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "v",
+     "tipo": "texto",
+     "texto": "28 V",
+     "tam_letra": 130,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@veintiocho",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "co",
+     "tipo": "etiqueta",
+     "texto": "CORREA DEL MOTOR",
+     "tam_letra": 56,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1500,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@correa:",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "master",
+   "texto": "El master va partido: BAT conecta la batería y ALT, el alternador.",
+   "claves": [
+    "BAT",
+    "ALT,"
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "m",
+     "tipo": "obj3d",
+     "modelo": "master",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.0,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "bt",
+     "tipo": "etiqueta",
+     "texto": "BAT = BATERÍA",
+     "tam_letra": 56,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1660,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@BAT",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "at",
+     "tipo": "etiqueta",
+     "texto": "ALT = ALTERNADOR",
+     "tam_letra": 56,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1500,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@ALT,",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "mag",
+   "texto": "Y si falla todo, el motor sigue: las magnetos no necesitan batería.",
+   "claves": [
+    "falla todo,",
+    "magnetos"
+   ],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.15
+   },
+   "actores": [
+    {
+     "id": "mg",
+     "tipo": "obj3d",
+     "modelo": "magneto_corte",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.2,
+     "giro_vel": -300,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "cp",
+     "tipo": "texto",
+     "texto": "¿TE ACUERDAS? CAP. 1",
+     "tam_letra": 70,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@magnetos",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "paralaje": 0.8
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. Siguiente: el sistema de vacío.",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "CAP. 12\nEL VACÍO",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}

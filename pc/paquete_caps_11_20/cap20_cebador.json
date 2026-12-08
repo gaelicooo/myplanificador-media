@@ -1,0 +1,313 @@
+{
+ "nombre": "cap20_cebador",
+ "salida": "cap20_cebador.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 20",
+  "titulo": "EL|CEBADOR",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "Con el motor frío, a la Cessna 172 le cuesta arrancar: para eso está el cebador.",
+   "claves": [
+    "motor frío,",
+    "cebador."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "tag",
+     "tipo": "etiqueta",
+     "texto": "¿CÓMO FUNCIONA? · CAP. 20",
+     "tam_letra": 50,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 250,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "sonido": "no"
+      }
+     ]
+    },
+    {
+     "id": "tit",
+     "tipo": "texto",
+     "texto": "EL CEBADOR",
+     "tam_letra": 110,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.12,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "tipo": "obj3d",
+     "modelo": "cebador",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.6,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "embolo",
+   "texto": "Tiras del émbolo y se llena de gasolina; al empujarlo, la inyecta en las entradas de los cilindros.",
+   "claves": [
+    "Tiras",
+    "inyecta"
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "c",
+     "tipo": "obj3d",
+     "modelo": "cebador",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.6,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "ti",
+     "tipo": "etiqueta",
+     "texto": "TIRAS: SE LLENA",
+     "tam_letra": 58,
+     "color": "#5aa0ff",
+     "x": 540,
+     "y": 800,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Tiras",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "in",
+     "tipo": "texto",
+     "texto": "EMPUJAS: INYECTA",
+     "tam_letra": 80,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@empujarlo,",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "bloquea",
+   "texto": "Luego se bloquea: si se queda abierto, la mezcla se enriquece de más.",
+   "claves": [
+    "bloquea:",
+    "de más."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "c",
+     "tipo": "obj3d",
+     "modelo": "cebador",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.6,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "bl",
+     "tipo": "texto",
+     "texto": "¡BLOQUÉALO!",
+     "tam_letra": 100,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@bloquea:",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. ¿Qué pieza explico ahora?",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "¿Y AHORA\nQUÉ PIEZA?",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}

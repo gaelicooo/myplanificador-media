@@ -1,0 +1,450 @@
+{
+ "nombre": "cap15_calefaccion",
+ "salida": "cap15_calefaccion.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 15",
+  "titulo": "LA|CALEFACCIÓN",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "¿Calefacción en una Cessna? Sí: se abre tirando del mando CABIN HEAT.",
+   "claves": [
+    "¿Calefacción",
+    "CABIN HEAT."
+   ],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.15
+   },
+   "actores": [
+    {
+     "id": "tag",
+     "tipo": "etiqueta",
+     "texto": "¿CÓMO FUNCIONA? · CAP. 15",
+     "tam_letra": 50,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 250,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "sonido": "no"
+      },
+      {
+       "tipo": "salir",
+       "t": "@mando",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "tit",
+     "tipo": "texto",
+     "texto": "LA CALEFACCIÓN",
+     "tam_letra": 110,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.12,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1100,
+     "tam": 3.0,
+     "giro_vel": 40,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "panel_panel_cabh",
+     "tipo": "recuadro",
+     "modelo": "panel_cabh",
+     "tam_modelo": 1.45,
+     "centro": [
+      0.5,
+      0.45
+     ],
+     "giro_vel": -180,
+     "ancho": 640,
+     "alto": 300,
+     "x": 540,
+     "y": 255,
+     "titulo": "EN CABINA · CESSNA 172",
+     "titulo_tam": 34,
+     "z": 120,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@mando",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "paralaje": 0.8
+   }
+  },
+  {
+   "id": "camisa",
+   "texto": "El aire pasa por una camisa que rodea el silenciador del escape, y se calienta.",
+   "claves": [
+    "camisa",
+    "se calienta."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "e",
+     "tipo": "obj3d",
+     "modelo": "escape_calef",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.3,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "si",
+     "tipo": "etiqueta",
+     "texto": "SILENCIADOR",
+     "tam_letra": 60,
+     "color": "#ffb347",
+     "x": 300,
+     "y": 1500,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@silenciador",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "ca",
+     "tipo": "etiqueta",
+     "texto": "CAMISA",
+     "tam_letra": 60,
+     "color": "#d9dde1",
+     "x": 780,
+     "y": 800,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@camisa",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "cal",
+     "tipo": "texto",
+     "texto": "¡AIRE CALIENTE!",
+     "tam_letra": 90,
+     "color": "#ff8a3d",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@calienta.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "co",
+   "texto": "Peligro: si el silenciador se agrieta, se cuela monóxido de carbono, que no huele.",
+   "claves": [
+    "Peligro:",
+    "monóxido de carbono,",
+    "no huele."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "e",
+     "tipo": "obj3d",
+     "modelo": "escape_calef",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.3,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "gr",
+     "tipo": "etiqueta",
+     "texto": "GRIETA",
+     "tam_letra": 60,
+     "color": "#ff5a5a",
+     "x": 300,
+     "y": 800,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@agrieta,",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "mo",
+     "tipo": "texto",
+     "texto": "MONÓXIDO: NO HUELE",
+     "tam_letra": 80,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@monóxido",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "detector",
+   "texto": "Por eso se revisa a menudo, y muchos pilotos llevan detector.",
+   "claves": [
+    "mantenimiento,",
+    "detector."
+   ],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.15
+   },
+   "actores": [
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1100,
+     "tam": 3.0,
+     "giro_vel": 40,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "mt",
+     "tipo": "etiqueta",
+     "texto": "SE REVISA A MENUDO",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1500,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@revisa",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "dt",
+     "tipo": "texto",
+     "texto": "+ DETECTOR DE CO",
+     "tam_letra": 80,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@detector.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "paralaje": 0.8
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. ¿Qué pieza explico ahora?",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "¿Y AHORA\nQUÉ PIEZA?",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}

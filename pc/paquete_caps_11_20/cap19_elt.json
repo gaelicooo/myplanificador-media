@@ -1,0 +1,405 @@
+{
+ "nombre": "cap19_elt",
+ "salida": "cap19_elt.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 19",
+  "titulo": "EL|ELT",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "En la cola va el ELT: una radiobaliza de emergencia.",
+   "claves": [
+    "ELT:",
+    "radiobaliza"
+   ],
+   "actores": [
+    {
+     "id": "tag",
+     "tipo": "etiqueta",
+     "texto": "¿CÓMO FUNCIONA? · CAP. 19",
+     "tam_letra": 50,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 250,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "sonido": "no"
+      }
+     ]
+    },
+    {
+     "id": "tit",
+     "tipo": "texto",
+     "texto": "EL ELT",
+     "tam_letra": 110,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.12,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "rb",
+     "tipo": "etiqueta",
+     "texto": "RADIOBALIZA DE EMERGENCIA",
+     "tam_letra": 52,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1480,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@radiobaliza",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_elt_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "golpe",
+   "texto": "Si el avión sufre un golpe fuerte, un interruptor de inercia la enciende sola.",
+   "claves": [
+    "golpe fuerte,",
+    "sola."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "e",
+     "tipo": "obj3d",
+     "modelo": "elt",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.3,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "g",
+     "tipo": "etiqueta",
+     "texto": "INTERRUPTOR DE INERCIA",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 800,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@interruptor",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "so",
+     "tipo": "texto",
+     "texto": "¡SE ENCIENDE SOLA!",
+     "tam_letra": 80,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@sola.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "frec",
+   "texto": "Emite en ciento veintiuno coma cinco megahercios, y las modernas en cuatrocientos seis.",
+   "claves": [
+    "ciento veintiuno",
+    "cuatrocientos seis."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "e",
+     "tipo": "obj3d",
+     "modelo": "elt",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.3,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "f1",
+     "tipo": "etiqueta",
+     "texto": "121,5 MHz",
+     "tam_letra": 64,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1500,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@ciento",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "tipo": "etiqueta",
+     "texto": "+ 406 MHz",
+     "tam_letra": 64,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1660,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@cuatrocientos",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "rescate",
+   "texto": "Los satélites captan la de cuatrocientos seis, y el rescate sabe dónde buscar.",
+   "claves": [
+    "satélites,",
+    "dónde buscar."
+   ],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.15
+   },
+   "actores": [
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1100,
+     "tam": 3.0,
+     "giro_vel": 40,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "sa",
+     "tipo": "texto",
+     "texto": "SATÉLITES AVISAN",
+     "tam_letra": 70,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1650,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@satélites,",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "paralaje": 0.8
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. Siguiente: el cebador.",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "CAP. 20\nEL CEBADOR",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}

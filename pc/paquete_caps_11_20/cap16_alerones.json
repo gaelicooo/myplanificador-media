@@ -1,0 +1,411 @@
+{
+ "nombre": "cap16_alerones",
+ "salida": "cap16_alerones.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 16",
+  "titulo": "LOS|ALERONES",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "Giras los cuernos a la izquierda: el alerón izquierdo sube y el derecho baja.",
+   "claves": [
+    "izquierda:",
+    "sube",
+    "baja."
+   ],
+   "actores": [
+    {
+     "id": "tag",
+     "tipo": "etiqueta",
+     "texto": "¿CÓMO FUNCIONA? · CAP. 16",
+     "tam_letra": 50,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 250,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "sonido": "no"
+      }
+     ]
+    },
+    {
+     "id": "tit",
+     "tipo": "texto",
+     "texto": "LOS ALERONES",
+     "tam_letra": 110,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.12,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "su",
+     "tipo": "etiqueta",
+     "texto": "IZQUIERDO SUBE",
+     "tam_letra": 58,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1320,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@sube",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "ba",
+     "tipo": "etiqueta",
+     "texto": "DERECHO BAJA",
+     "tam_letra": 58,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1480,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@baja.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_alerones_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "cables",
+   "texto": "No hay motores ni hidráulica: todo va con cables y poleas.",
+   "claves": [
+    "cables",
+    "poleas."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "c",
+     "tipo": "obj3d",
+     "modelo": "cuernos_roll",
+     "x": 470,
+     "y": 1150,
+     "tam": 2.0,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "cp",
+     "tipo": "texto",
+     "texto": "CABLES Y POLEAS",
+     "tam_letra": 90,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@cables",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "sust",
+   "texto": "El ala con el alerón abajo gana sustentación y sube: así se inclina el avión.",
+   "claves": [
+    "alerón abajo",
+    "se inclina"
+   ],
+   "actores": [
+    {
+     "id": "ms",
+     "tipo": "etiqueta",
+     "texto": "+ SUSTENTACIÓN",
+     "tam_letra": 60,
+     "color": "#7CFC9A",
+     "x": 540,
+     "y": 1480,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@sustentación",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "in",
+     "tipo": "texto",
+     "texto": "¡SE INCLINA!",
+     "tam_letra": 100,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@inclina",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_alerones_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "check",
+   "texto": "Por eso, antes de despegar, se comprueba que cada uno se mueve hacia el lado correcto.",
+   "claves": [
+    "antes de despegar,",
+    "lado correcto."
+   ],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.15
+   },
+   "actores": [
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1100,
+     "tam": 3.0,
+     "giro_vel": 40,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "ck",
+     "tipo": "texto",
+     "texto": "¡COMPRUÉBALO!",
+     "tam_letra": 100,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1650,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@comprueba",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "paralaje": 0.8
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. Siguiente: el timón de profundidad.",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "CAP. 17\nTIMÓN DE\nPROFUNDIDAD",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}
