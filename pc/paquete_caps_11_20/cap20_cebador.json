@@ -70,9 +70,9 @@
      "id": "c",
      "tipo": "obj3d",
      "modelo": "cebador",
-     "x": 540,
-     "y": 1150,
-     "tam": 2.6,
+     "x": 520,
+     "y": 1130,
+     "tam": 3.4,
      "giro_vel": -180,
      "acciones": [
       {
@@ -105,9 +105,9 @@
      "id": "c",
      "tipo": "obj3d",
      "modelo": "cebador",
-     "x": 540,
-     "y": 1150,
-     "tam": 2.6,
+     "x": 520,
+     "y": 1130,
+     "tam": 3.4,
      "giro_vel": -180,
      "acciones": [
       {
@@ -174,9 +174,9 @@
      "id": "c",
      "tipo": "obj3d",
      "modelo": "cebador",
-     "x": 540,
-     "y": 1150,
-     "tam": 2.6,
+     "x": 520,
+     "y": 1130,
+     "tam": 3.4,
      "giro_vel": -180,
      "acciones": [
       {

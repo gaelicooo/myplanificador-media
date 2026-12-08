@@ -1,0 +1,421 @@
+{
+ "nombre": "cap14_luces",
+ "salida": "cap14_luces.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 14",
+  "titulo": "LAS|LUCES",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "De noche, la Cessna 172 te dice con sus luces hacia dónde va.",
+   "claves": [
+    "De noche,",
+    "hacia dónde va."
+   ],
+   "actores": [
+    {
+     "id": "tag",
+     "tipo": "etiqueta",
+     "texto": "¿CÓMO FUNCIONA? · CAP. 14",
+     "tam_letra": 50,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 250,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "sonido": "no"
+      }
+     ]
+    },
+    {
+     "id": "tit",
+     "tipo": "texto",
+     "texto": "LAS LUCES",
+     "tam_letra": 110,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.12,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_luces_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "nav",
+   "texto": "Roja en la punta izquierda, verde en la derecha y blanca en la cola.",
+   "claves": [
+    "Roja",
+    "verde",
+    "blanca"
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "tipo": "etiqueta",
+     "texto": "ROJA: PUNTA IZQUIERDA",
+     "tam_letra": 60,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1300,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Roja",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "v",
+     "tipo": "etiqueta",
+     "texto": "VERDE: DERECHA",
+     "tam_letra": 60,
+     "color": "#7CFC9A",
+     "x": 540,
+     "y": 1460,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@verde",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "tipo": "etiqueta",
+     "texto": "BLANCA: COLA",
+     "tam_letra": 60,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1620,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@blanca",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_lucesb_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "bcn",
+   "texto": "En la deriva, una baliza roja que destella, y en las puntas, estrobos blancos.",
+   "claves": [
+    "baliza roja",
+    "estrobos blancos."
+   ],
+   "actores": [
+    {
+     "id": "bz",
+     "tipo": "etiqueta",
+     "texto": "BALIZA",
+     "tam_letra": 60,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1460,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@baliza",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "es",
+     "tipo": "etiqueta",
+     "texto": "ESTROBOS",
+     "tam_letra": 60,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1620,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@estrobos",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_luces_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "frente",
+   "texto": "Si ves la verde a tu izquierda y la roja a tu derecha, viene de frente hacia ti.",
+   "claves": [
+    "verde",
+    "roja",
+    "de frente"
+   ],
+   "actores": [
+    {
+     "id": "fr",
+     "tipo": "texto",
+     "texto": "¡DE FRENTE!",
+     "tam_letra": 110,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1650,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@frente",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_luces_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. Siguiente: la calefacción.",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "CAP. 15\nLA CALEFACCIÓN",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}

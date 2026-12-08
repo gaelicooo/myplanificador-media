@@ -1,0 +1,399 @@
+{
+ "nombre": "cap13_brujula",
+ "salida": "cap13_brujula.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 13",
+  "titulo": "LA|BRÚJULA",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "Arriba del parabrisas va la brújula: no necesita electricidad ni vacío.",
+   "claves": [
+    "brújula:",
+    "ni vacío."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "tag",
+     "tipo": "etiqueta",
+     "texto": "¿CÓMO FUNCIONA? · CAP. 13",
+     "tam_letra": 50,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 250,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "sonido": "no"
+      }
+     ]
+    },
+    {
+     "id": "tit",
+     "tipo": "texto",
+     "texto": "LA BRÚJULA",
+     "tam_letra": 110,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.12,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "tipo": "obj3d",
+     "modelo": "brujula",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.0,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "se",
+     "tipo": "etiqueta",
+     "texto": "SIN ELECTRICIDAD NI VACÍO",
+     "tam_letra": 50,
+     "color": "#7CFC9A",
+     "x": 540,
+     "y": 1480,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@electricidad",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "imanes",
+   "texto": "Dentro, dos imanes van sobre un flotador, bañados en un líquido parecido al queroseno.",
+   "claves": [
+    "dos imanes",
+    "queroseno."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "b",
+     "tipo": "obj3d",
+     "modelo": "brujula",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.2,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "im",
+     "tipo": "etiqueta",
+     "texto": "2 IMANES",
+     "tam_letra": 60,
+     "color": "#ff5a5a",
+     "x": 780,
+     "y": 800,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@imanes",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "q",
+     "tipo": "texto",
+     "texto": "COMO QUEROSENO",
+     "tam_letra": 90,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@queroseno.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "liquido",
+   "texto": "El líquido frena las oscilaciones de la tarjeta.",
+   "claves": [
+    "líquido",
+    "no baile."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "b",
+     "tipo": "obj3d",
+     "modelo": "brujula",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.2,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "fr",
+     "tipo": "texto",
+     "texto": "FRENA EL BAILE",
+     "tam_letra": 90,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@frena",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "desvio",
+   "texto": "Debajo, una tarjeta de desvíos corrige el error de la radio y el metal.",
+   "claves": [
+    "tarjeta de desvíos:",
+    "metal"
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "b",
+     "tipo": "obj3d",
+     "modelo": "brujula",
+     "x": 540,
+     "y": 1100,
+     "tam": 2.2,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "td",
+     "tipo": "etiqueta",
+     "texto": "TARJETA DE DESVÍOS",
+     "tam_letra": 56,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1560,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@tarjeta",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "rm",
+     "tipo": "texto",
+     "texto": "RADIO + METAL = ERROR",
+     "tam_letra": 64,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1740,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@radio",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. Siguiente: las luces.",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "CAP. 14\nLAS LUCES",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}

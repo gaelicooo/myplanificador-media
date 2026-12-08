@@ -1,0 +1,416 @@
+{
+ "nombre": "cap12_vacio",
+ "salida": "cap12_vacio.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 12",
+  "titulo": "EL|VACÍO",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "El horizonte artificial no va con electricidad: va con aire.",
+   "claves": [
+    "horizonte artificial",
+    "con aire."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "tag",
+     "tipo": "etiqueta",
+     "texto": "¿CÓMO FUNCIONA? · CAP. 12",
+     "tam_letra": 50,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 250,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "sonido": "no"
+      }
+     ]
+    },
+    {
+     "id": "tit",
+     "tipo": "texto",
+     "texto": "EL VACÍO",
+     "tam_letra": 110,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.12,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "s",
+     "tipo": "obj3d",
+     "modelo": "seis_vacio",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.2,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "ha",
+     "tipo": "etiqueta",
+     "texto": "HORIZONTE",
+     "tam_letra": 60,
+     "color": "#ff9f0a",
+     "x": 540,
+     "y": 800,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@horizonte",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "di",
+     "tipo": "etiqueta",
+     "texto": "Y EL DIRECCIONAL",
+     "tam_letra": 56,
+     "color": "#ff9f0a",
+     "x": 540,
+     "y": 1500,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@aire.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "bomba",
+   "texto": "Una bomba del motor chupa aire, y ese aire hace girar un giróscopo.",
+   "claves": [
+    "bomba",
+    "giróscopo."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "g",
+     "tipo": "obj3d",
+     "modelo": "giroscopo",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.3,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "bv",
+     "tipo": "etiqueta",
+     "texto": "BOMBA DE VACÍO EN EL MOTOR",
+     "tam_letra": 50,
+     "color": "#5ac8ff",
+     "x": 540,
+     "y": 800,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@bomba",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "gi",
+     "tipo": "texto",
+     "texto": "GIRÓSCOPO",
+     "tam_letra": 90,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@giróscopo.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "succion",
+   "texto": "El indicador de succión debe marcar entre cuatro coma seis y cinco coma cuatro pulgadas.",
+   "claves": [
+    "succión",
+    "cinco coma cuatro"
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "sg",
+     "tipo": "obj3d",
+     "modelo": "succion",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.0,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "r",
+     "tipo": "texto",
+     "texto": "4,6 - 5,4 IN HG",
+     "tam_letra": 90,
+     "color": "#7CFC9A",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@cuatro",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "tc",
+   "texto": "Si la bomba falla, te queda el coordinador de giro, que es eléctrico.",
+   "claves": [
+    "falla,",
+    "eléctrico."
+   ],
+   "fondo": {
+    "tipo": "liso",
+    "color": "#0d1b2a"
+   },
+   "actores": [
+    {
+     "id": "s",
+     "tipo": "obj3d",
+     "modelo": "seis_tc",
+     "x": 540,
+     "y": 1150,
+     "tam": 2.2,
+     "giro_vel": -180,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "tc",
+     "tipo": "etiqueta",
+     "texto": "COORDINADOR DE GIRO",
+     "tam_letra": 48,
+     "color": "#7CFC9A",
+     "x": 320,
+     "y": 1500,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@coordinador",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "el",
+     "tipo": "texto",
+     "texto": "ELÉCTRICO",
+     "tam_letra": 90,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@eléctrico.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "profundidad_opc": {
+    "bloom": 0.2,
+    "paralaje": 0.4
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. Siguiente: la brújula.",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "CAP. 13\nLA BRÚJULA",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}
