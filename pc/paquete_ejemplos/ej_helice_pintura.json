@@ -1,0 +1,401 @@
+{
+ "nombre": "ej_helice_pintura",
+ "salida": "ej_helice_pintura.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 21",
+  "titulo": "¿POR QUÉ VA|NEGRA?",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "¿Por qué la hélice de la Cessna 172 va pintada de negro por detrás?",
+   "claves": [
+    "negro"
+   ],
+   "actores": [
+    {
+     "id": "q",
+     "tipo": "texto",
+     "texto": "¿POR QUÉ VA\nNEGRA POR DETRÁS?",
+     "tam_letra": 96,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1640,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_helsep_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "ves",
+   "texto": "Esa cara es la que ves desde la cabina: si brillara, el sol te deslumbraría.",
+   "claves": [
+    "cabina.",
+    "deslumbraría"
+   ],
+   "actores": [
+    {
+     "id": "ct",
+     "tipo": "etiqueta",
+     "texto": "CARA QUE VE EL PILOTO",
+     "tam_letra": 58,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@cara",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "de",
+     "tipo": "texto",
+     "texto": "¡DESLUMBRA!",
+     "tam_letra": 110,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@deslumbraría",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_helsep2_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "mate",
+   "texto": "Por eso es negro mate: antirreflejo, no antiestática.",
+   "claves": [
+    "negro mate:",
+    "antirreflejo,"
+   ],
+   "actores": [
+    {
+     "id": "nm",
+     "tipo": "etiqueta",
+     "texto": "NEGRO MATE",
+     "tam_letra": 64,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@negro",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "ar",
+     "tipo": "texto",
+     "texto": "ANTIRREFLEJO",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@antirreflejo,",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_helsep2_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "puntas",
+   "texto": "Y las puntas van de colores para que se vea girando en tierra.",
+   "claves": [
+    "puntas",
+    "girando"
+   ],
+   "actores": [
+    {
+     "id": "pu",
+     "tipo": "etiqueta",
+     "texto": "PUNTAS VISIBLES",
+     "tam_letra": 64,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@puntas",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "ojo",
+     "tipo": "texto",
+     "texto": "¡OJO EN TIERRA!",
+     "tam_letra": 100,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1700,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@girando",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_helsep2_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. Siguiente: los cables de mando.",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "¿Y TÚ LO SABÍAS?",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}

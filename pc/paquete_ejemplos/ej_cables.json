@@ -1,0 +1,478 @@
+{
+ "nombre": "ej_cables",
+ "salida": "ej_cables.mp4",
+ "musica": "sneaky_snitch",
+ "profundidad": true,
+ "vol_musica": 0.28,
+ "vol_efectos": 0.35,
+ "portada": {
+  "etiqueta": "¿CÓMO FUNCIONA? · CAP. 22",
+  "titulo": "¿QUÉ MUEVE|LOS TIMONES?",
+  "personajes": [
+   {
+    "tipo": "obj3d",
+    "modelo": "avion_c172",
+    "angulo": 30,
+    "tam": 1.9,
+    "x": 540,
+    "y": 1370
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "¿Qué une los mandos de la Cessna 172 con los timones? Mira sin avión: cables.",
+   "claves": [
+    "Mira",
+    "cables."
+   ],
+   "actores": [
+    {
+     "id": "q",
+     "tipo": "texto",
+     "texto": "¿QUÉ MUEVE\nLOS TIMONES?",
+     "tam_letra": 100,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1640,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      },
+      {
+       "tipo": "salir",
+       "t": "@cables.",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "ca",
+     "tipo": "texto",
+     "texto": "CABLES",
+     "tam_letra": 130,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1660,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@cables.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_cab0_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "alerones",
+   "texto": "Los de alerones se cruzan en el techo y van a las alas.",
+   "claves": [
+    "alerones",
+    "cruzan",
+    "alas."
+   ],
+   "actores": [
+    {
+     "id": "al",
+     "tipo": "etiqueta",
+     "texto": "ALERONES",
+     "tam_letra": 64,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@alerones",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "cr",
+     "tipo": "texto",
+     "texto": "SE CRUZAN EN EL TECHO",
+     "tam_letra": 76,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1680,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@cruzan",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_cabA_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "cola",
+   "texto": "Profundidad, dirección y compensador: dos cables cada uno, porque solo tiran.",
+   "claves": [
+    "Profundidad,",
+    "compensador:",
+    "tiran."
+   ],
+   "actores": [
+    {
+     "id": "pr",
+     "tipo": "etiqueta",
+     "texto": "PROFUNDIDAD",
+     "tam_letra": 44,
+     "color": "#33ddff",
+     "x": 210,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Profundidad,",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "di",
+     "tipo": "etiqueta",
+     "texto": "DIRECCIÓN",
+     "tam_letra": 44,
+     "color": "#ff5a5a",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@dirección",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "co",
+     "tipo": "etiqueta",
+     "texto": "COMPENSADOR",
+     "tam_letra": 44,
+     "color": "#5cff7a",
+     "x": 870,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@compensador:",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "ti",
+     "tipo": "texto",
+     "texto": "UN CABLE SOLO TIRA",
+     "tam_letra": 80,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1680,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@tiran.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_cabE_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "tension",
+   "texto": "Los puntos son poleas; las barritas, tensores. Se miden con tensiómetro.",
+   "claves": [
+    "poleas;",
+    "tensores.",
+    "tensiómetro."
+   ],
+   "actores": [
+    {
+     "id": "po",
+     "tipo": "etiqueta",
+     "texto": "POLEAS",
+     "tam_letra": 54,
+     "color": "#ffffff",
+     "x": 330,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@poleas;",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "te",
+     "tipo": "etiqueta",
+     "texto": "TENSORES",
+     "tam_letra": 54,
+     "color": "#d9a520",
+     "x": 760,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@tensores.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "tm",
+     "tipo": "texto",
+     "texto": "TENSIÓMETRO",
+     "tam_letra": 90,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1740,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@tensiómetro.",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "fondo": {
+    "tipo": "secuencia",
+    "src": "seq_cabT_c172"
+   },
+   "camara": [
+    {
+     "t": 0,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    },
+    {
+     "t": 20,
+     "zoom": 1.0,
+     "x": 540,
+     "y": 960
+    }
+   ],
+   "golpes": false,
+   "profundidad_opc": {
+    "desenfoque": 0,
+    "paralaje": 0,
+    "balanceo": 0,
+    "bloom": 0.05,
+    "luz": [
+     255,
+     245,
+     230
+    ]
+   }
+  },
+  {
+   "id": "final",
+   "texto": "¿Dudas? Te leo en comentarios. Siguiente: el timón de dirección.",
+   "claves": [],
+   "fondo": {
+    "tipo": "foto",
+    "src": "fondos3d/cielo.jpg",
+    "oscuro": 0.35
+   },
+   "actores": [
+    {
+     "id": "cartel",
+     "tipo": "texto",
+     "texto": "¿Y TÚ LO SABÍAS?",
+     "tam_letra": 110,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 330,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0.05,
+       "desde": "escala",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "av",
+     "tipo": "obj3d",
+     "modelo": "avion_c172",
+     "x": 540,
+     "y": 1120,
+     "tam": 3.0,
+     "giro_vel": 60,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": 0,
+       "desde": "abajo",
+       "dur": 0.5
+      },
+      {
+       "tipo": "saltar",
+       "t": 0.6,
+       "veces": 2,
+       "altura": 90
+      }
+     ]
+    },
+    {
+     "id": "com",
+     "tipo": "etiqueta",
+     "texto": "¿DUDAS? TE LEO EN COMENTARIOS",
+     "tam_letra": 52,
+     "color": "#FFD60A",
+     "x": 540,
+     "y": 1540,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@Dudas",
+       "desde": "escala",
+       "dur": 0.3
+      },
+      {
+       "tipo": "zoom",
+       "t": "@comentarios",
+       "escala": 1.12,
+       "vuelve": true,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "sig",
+     "tipo": "etiqueta",
+     "texto": "¡Y SÍGUEME!",
+     "tam_letra": 52,
+     "color": "#ffffff",
+     "x": 540,
+     "y": 1720,
+     "acciones": [
+      {
+       "tipo": "entrar",
+       "t": "@leo",
+       "desde": "escala",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "subtitulos": false,
+   "pausa_fin": 0.3,
+   "profundidad_opc": {
+    "bloom": 0.08,
+    "desenfoque": 2.5
+   }
+  }
+ ]
+}
